@@ -50,7 +50,7 @@ pipeline {
             steps {
                 // Instala o Chromium + dependências do sistema (Linux)
                 // "--with-deps" resolve libs necessárias automaticamente
-                sh 'npx playwright install --with-deps chromium'
+                sh 'npx playwright install chromium'
             }
         }
 
